@@ -1,0 +1,172 @@
+/* @media screen and (min-width: 391px) {
+  .what-inner {
+    padding: 45px;
+  }
+} */
+@media screen and (min-width: 1280px) {
+  .header-section {
+    background-image: url(../images/hero-bg-img.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+
+    z-index: 0;
+  }
+  .dropdown-menu[data-bs-popper] {
+    top: 100%;
+    left: 0%;
+    margin-top: var(--bs-dropdown-spacer);
+    transform: translate(-65%, 2%);
+  }
+  .dropdown-menu {
+    --bs-dropdown-zindex: 1000;
+    --bs-dropdown-min-width: 70rem;
+    --bs-dropdown-padding-x: 0;
+    --bs-dropdown-padding-y: 0.5rem;
+    --bs-dropdown-spacer: 0.125rem;
+
+    max-height: 680px;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    padding: 1rem;
+  }
+  .text-xs {
+    font-size: 14px;
+  }
+  .luxary-villa img {
+    width: 20%;
+    height: 3rem;
+  }
+  .head-layer {
+    height: 100vh;
+    background-color: rgba(121, 78, 163, 0.7);
+    z-index: 555;
+  }
+  .hero-title {
+    width: 50%;
+  }
+  .hero-content {
+    width: 60%;
+  }
+  .footer-head {
+    width: 55%;
+    margin-top: 45px;
+  }
+
+  .properties-title h6 {
+    background-color: var(--light-purple);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset,
+      rgba(0, 0, 0, 0) 0px 18px 36px -18px inset;
+    width: 14%;
+    color: var(--main-color);
+    font-size: 14px;
+    position: relative;
+  }
+  .properties-title p {
+    color: var(--text-grey);
+    width: 35%;
+  }
+  /* start servieces */
+  .buying-img-inner .buying-percentage {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    top: 80%;
+    left: -2%;
+    width: 25%;
+  }
+  .chart-percentage {
+    width: 25%;
+  }
+  .dash-img-inner .dash-percentage {
+    width: 30%;
+  }
+  .buying-img-inner .build-percentage {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    top: 80%;
+    left: -2%;
+    width: 35%;
+  }
+  /* Start client */
+  .carousel-arrow {
+    width: 50px;
+    height: 50px;
+    background-color: #845db7;
+    border-radius: 50%;
+    margin-inline: 2rem;
+  }
+  .carousel-inner .card {
+    width: 60%;
+  }
+  /* Start question */
+  .question-inner {
+    width: 70%;
+  }
+  /* Start Contact Us */
+  .contact-us::after {
+    content: "";
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 3px solid #ddd6ff;
+    position: absolute;
+    top: 10%;
+    right: 8%;
+    z-index: 3;
+    display: block;
+  }
+  .main-contact::after {
+    content: "";
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: var(--bg-icon);
+    position: absolute;
+    top: -5%;
+    right: -5%;
+    z-index: 3;
+    display: block;
+  }
+  .contact-us::before {
+    content: "";
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 3px solid #ddd6ff;
+    position: absolute;
+    bottom: 9%;
+    left: 6%;
+    z-index: 3;
+    display: block;
+  }
+  .main-contact::before {
+    content: "";
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: var(--bg-icon);
+    position: absolute;
+    bottom: -5%;
+    left: -5%;
+    z-index: 3;
+    display: block;
+  }
+  .contact-title p {
+    width: 50%;
+  }
+  .cont-input {
+    width: 50%;
+  }
+  /* Start footer */
+  .footer-inner::after {
+    content: "";
+    width: 100%;
+    height: 1px;
+    background-color: var(--text-grey);
+    position: absolute;
+    top: 90%;
+    left: 0%;
+  }
+}
